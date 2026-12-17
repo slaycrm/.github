@@ -1,0 +1,27 @@
+name: Bug report (plugins and integrations)
+description: Report a problem with code in this repository, such as the Claude plugin. For problems with the Slay CRM app itself, contact support instead.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. This form is for code published in this GitHub repository. For help with your Slay CRM account, contact hello@slaycrm.eu. Never include passwords, tokens or customer data.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: For example Claude Code version, Claude app, Cowork, operating system.

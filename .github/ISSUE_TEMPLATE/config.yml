@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Slay CRM customer support
+    url: https://www.slaycrm.eu
+    about: Questions about your Slay CRM account, data or billing? Contact us via slaycrm.eu or hello@slaycrm.eu. GitHub issues are not monitored for customer support.
+  - name: Report a security vulnerability
+    url: https://www.slaycrm.eu/security
+    about: Please report security issues privately to hello@slaycrm.eu, never in a public issue.
